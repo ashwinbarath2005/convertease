@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ConvertEase - Free online multi-tool utility website. Compress images, convert formats, merge PDFs, count words, generate passwords, calculate BMI and more. Fast, secure, and completely free.">
+    <meta name="keywords" content="image compressor, PDF converter, word counter, password generator, BMI calculator, online tools, free utilities">
+    <meta name="author" content="ConvertEase">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://convertease.com/">
+    <meta property="og:title" content="ConvertEase - Free Online Multi-Tool Utility Website">
+    <meta property="og:description" content="Free online tools for images, PDFs, text, and utilities. Fast, secure, and completely free.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://convertease.com/">
+    <meta property="twitter:title" content="ConvertEase - Free Online Multi-Tool Utility Website">
+    <meta property="twitter:description" content="Free online tools for images, PDFs, text, and utilities. Fast, secure, and completely free.">
+    
+    <title>ConvertEase - Free Online Multi-Tool Utility Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ConvertEase",
+        "description": "Free online multi-tool utility website with image compression, PDF conversion, text tools, and utility calculators",
+        "url": "https://convertease.com",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "Image Compression",
+            "Image Format Conversion",
+            "PDF Tools",
+            "Text Analysis",
+            "Password Generator",
+            "BMI Calculator",
+            "Age Calculator"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="#home" class="logo">ConvertEase</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="#image-tools" class="nav-link">Image Tools <span class="dropdown-arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#image-tools/compressor">Image Compressor</a></li>
+                        <li><a href="#image-tools/jpg-to-png">JPG to PNG</a></li>
+                        <li><a href="#image-tools/png-to-jpg">PNG to JPG</a></li>
+                        <li><a href="#image-tools/webp-converter">WEBP Converter</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#pdf-tools" class="nav-link">PDF Tools <span class="dropdown-arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#pdf-tools/pdf-to-image">PDF to Image</a></li>
+                        <li><a href="#pdf-tools/merge-pdf">Merge PDF</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#text-tools" class="nav-link">Text Tools <span class="dropdown-arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#text-tools/word-counter">Word Counter</a></li>
+                        <li><a href="#text-tools/character-counter">Character Counter</a></li>
+                        <li><a href="#text-tools/case-converter">Case Converter</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#utility-tools" class="nav-link">Utility Tools <span class="dropdown-arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#utility-tools/password-generator">Password Generator</a></li>
+                        <li><a href="#utility-tools/bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="#utility-tools/age-calculator">Age Calculator</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- AdSense Banner (Top) -->
+    <div class="adsense-banner-top" id="adsenseBannerTop">
+        <div class="ad-placeholder">Advertisement</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Breadcrumb Navigation -->
+        <nav class="breadcrumb" id="breadcrumb" style="display: none;">
+            <a href="#home">Home</a>
+            <span class="breadcrumb-separator">›</span>
+            <span id="breadcrumbCurrent"></span>
+        </nav>
+
+        <!-- Home Page -->
+        <section id="home" class="page-section active">
+            <div class="container">
+                <h1 class="page-title">Welcome to ConvertEase</h1>
+                <p class="page-subtitle">Free, fast, and secure online tools for all your conversion needs</p>
+                
+                <!-- Tool Categories Grid -->
+                <div class="tool-categories">
+                    <div class="tool-category-card">
+                        <div class="tool-icon">📸</div>
+                        <h2>Image Tools</h2>
+                        <p>Compress, convert, and optimize your images</p>
+                        <ul class="tool-list">
+                            <li><a href="#image-tools/compressor">Image Compressor</a></li>
+                            <li><a href="#image-tools/jpg-to-png">JPG to PNG</a></li>
+                            <li><a href="#image-tools/png-to-jpg">PNG to JPG</a></li>
+                            <li><a href="#image-tools/webp-converter">WEBP Converter</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tool-category-card">
+                        <div class="tool-icon">📄</div>
+                        <h2>PDF Tools</h2>
+                        <p>Convert and merge PDF documents</p>
+                        <ul class="tool-list">
+                            <li><a href="#pdf-tools/pdf-to-image">PDF to Image</a></li>
+                            <li><a href="#pdf-tools/merge-pdf">Merge PDF</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tool-category-card">
+                        <div class="tool-icon">✍️</div>
+                        <h2>Text Tools</h2>
+                        <p>Analyze and transform your text</p>
+                        <ul class="tool-list">
+                            <li><a href="#text-tools/word-counter">Word Counter</a></li>
+                            <li><a href="#text-tools/character-counter">Character Counter</a></li>
+                            <li><a href="#text-tools/case-converter">Case Converter</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tool-category-card">
+                        <div class="tool-icon">🔢</div>
+                        <h2>Utility Tools</h2>
+                        <p>Generate passwords and calculate values</p>
+                        <ul class="tool-list">
+                            <li><a href="#utility-tools/password-generator">Password Generator</a></li>
+                            <li><a href="#utility-tools/bmi-calculator">BMI Calculator</a></li>
+                            <li><a href="#utility-tools/age-calculator">Age Calculator</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tool Sections (dynamically loaded) -->
+        <section id="image-tools" class="page-section"></section>
+        <section id="pdf-tools" class="page-section"></section>
+        <section id="text-tools" class="page-section"></section>
+        <section id="utility-tools" class="page-section"></section>
+    </main>
+
+    <!-- AdSense In-Content -->
+    <div class="adsense-incontent" id="adsenseInContent">
+        <div class="ad-placeholder">Advertisement</div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 ConvertEase. All rights reserved.</p>
+            <p class="footer-note">Free online tools - No registration required - Privacy focused</p>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent (Placeholder) -->
+    <div class="cookie-consent" id="cookieConsent" style="display: none;">
+        <div class="cookie-content">
+            <p>We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
+            <button class="cookie-accept" id="cookieAccept">Accept</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/imageTools.js"></script>
+    <script src="js/pdfTools.js"></script>
+    <script src="js/textTools.js"></script>
+    <script src="js/utilityTools.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
+
